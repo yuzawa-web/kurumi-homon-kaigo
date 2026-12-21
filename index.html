@@ -120,6 +120,12 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 .svc ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .svc li{background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;color:#1E4068;font-weight:700}
 .d1-card.nophoto{grid-template-columns:1fr 96px}
+.fit{max-width:860px;margin:-16px auto 48px;background:#FBF5F3;border:2px solid #E7C9C3;border-radius:18px;padding:24px 28px}
+.fit__h{margin:0 0 14px;text-align:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:20px;color:#A93A2E}
+.fit ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.fit li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.7;font-weight:700;color:#23303B}
+.fit li svg{flex:none;margin-top:2px}
+@media (max-width:820px){.fit ul{grid-template-columns:minmax(0,1fr)}.fit{padding:20px 18px}}
 @media (max-width:820px){.svc{grid-template-columns:minmax(0,1fr)}.d1-card.nophoto{grid-template-columns:1fr}}
 </style>
 </head>
@@ -186,23 +192,23 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
           <h3>医療と介護がつながる、安心の在宅生活</h3>
           <p>医療法人のグループの訪問介護事業所なので、訪問看護師や病院と連携しながらお手伝いできます。看取りの支援にも対応し、ご本人とご家族の想いに寄り添いながら、ご自宅での暮らしを支えます。</p>
         </div>
-        <div class="pt__photo ph" role="img" aria-label="事務所で情報を共有するスタッフ" style="background:url(kurumi-homon-kaigo-pt1.jpg) 50% 50%/cover no-repeat"></div>
+        <div class="pt__photo ph" role="img" aria-label="書類を受け渡しながら打ち合わせをするスタッフ" style="background:url(kurumi-homon-kaigo-pt1.jpg) 60% 50%/cover no-repeat"></div>
       </article>
       <article class="pt">
         <div class="pt__body">
           <span class="pt__tri" style="background: #A93A2E" aria-hidden="true"></span><span class="pt__no" aria-hidden="true">2</span>
-          <h3>有資格者による、きめ細やかな支援</h3>
-          <p>介護福祉士や初任者研修修了者など、専門の知識をもつスタッフが、お一人おひとりに合わせて対応します。生活歴やご自身でできることを大切にしながら、身の回りのお手伝いから体の介護まで支援します。</p>
+          <h3>土曜・祝日も訪問。急な予定変更にも連絡がつく</h3>
+          <p>平日だけでなく、土曜・祝日も8:30〜18:00に訪問しています（それ以外の時間もご相談ください）。キャンセルなどの急なご連絡は、受付時間外でも専用の窓口で日曜・祝日も受け付けています。</p>
         </div>
-        <div class="pt__photo ph" role="img" aria-label="洗濯物を干すヘルパー" style="background:url(kurumi-homon-kaigo-pt2.jpg) 50% 30%/cover no-repeat"></div>
+        <div class="pt__photo ph" role="img" aria-label="ご自宅の玄関でインターホンを押すヘルパー" style="background:url(kurumi-homon-kaigo-pt2.jpg) 50% 30%/cover no-repeat"></div>
       </article>
       <article class="pt">
         <div class="pt__body">
           <span class="pt__tri" style="background: #688B62" aria-hidden="true"></span><span class="pt__no" aria-hidden="true">3</span>
-          <h3>地域に根ざした、相談しやすい事業所</h3>
-          <p>さいたま市西区を中心に、地域に根ざした事業所として、身近で相談しやすい訪問介護を目指しています。「こんなことも頼める？」という段階から、まずはお気軽にお電話ください。</p>
+          <h3>チームで情報を共有し、だれが行っても同じ安心を</h3>
+          <p>訪問の合間に事務所へ戻り、利用者さまの様子をスタッフ同士で共有しています。毎月の勉強会「こりすの会」で学び合い、担当がかわっても、同じ質のお手伝いができるようにしています。</p>
         </div>
-        <div class="pt__photo ph" role="img" aria-label="住宅街を歩いて訪問に向かうスタッフ" style="background:url(kurumi-homon-kaigo-pt3.jpg) 50% 50%/cover no-repeat"></div>
+        <div class="pt__photo ph" role="img" aria-label="事務所で利用者さまの情報を共有するスタッフ" style="background:url(kurumi-homon-kaigo-pt3.jpg) 50% 50%/cover no-repeat"></div>
       </article>
       <article class="pt">
         <div class="pt__body">
@@ -218,7 +224,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
           <h3>障害のある方の福祉サービスにも一部対応</h3>
           <p>介護保険の訪問介護のほか、障害福祉サービスの訪問介護にも一部対応しています。介護保険との併用など、ご利用のかたちもご相談ください。</p>
         </div>
-        <div class="pt__photo ph" role="img" aria-label="テーブルで話をするスタッフ" style="flex-basis: 34%;background:url(kurumi-homon-kaigo-pt5.jpg) 50% 50%/cover no-repeat"></div>
+        <div class="pt__photo ph" role="img" aria-label="訪問に出発するヘルパー" style="flex-basis: 34%;background:url(kurumi-homon-kaigo-pt5.jpg) 50% 40%/cover no-repeat"></div>
       </article>
     </div>
 
