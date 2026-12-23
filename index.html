@@ -318,10 +318,25 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
     <h2 class="h2" id="fee-title">ご利用料金について</h2>
     <svg class="uline" viewBox="0 0 120 10" aria-hidden="true"><path d="M3 6 C 30 2, 60 9, 117 4" stroke="#E4C939" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
     <p class="lede">介護保険が使えます。ご負担は、介護保険負担割合証に書かれた割合（1〜3割）に応じた金額です。</p>
-    <div style="border: 1px solid #E2D9C6; border-radius: 16px; padding: 26px; margin-bottom: 24px">
+    <div class="fbox" style="border: 1px solid #E2D9C6; border-radius: 16px; padding: 26px; margin-bottom: 24px">
       <h3 style="margin: 0 0 4px; font-family: 'Zen Maru Gothic', sans-serif; font-size: 19px; color: #1E4068">介護保険の自己負担の目安</h3>
-      <p style="margin: 0 0 14px; font-size: 13px; color: #5A6874">サービスの種類（身体介護・生活援助）と時間によって変わります</p>
-      <p style="margin: 0"><span class="blank">料金表（別紙「訪問介護利用料のご案内」）をいただければ、ここに金額の表を入れます</span></p>
+      <p style="margin: 0 0 14px; font-size: 13px; color: #5A6874">サービスの種類（身体介護・生活援助）と時間によって変わります。ご負担の割合は、介護保険負担割合証でご確認ください</p>
+      <style>
+.ftbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 6px}
+.ftbl{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5;color:#23303B;min-width:300px}
+.ftbl caption{caption-side:top;text-align:left;font-weight:700;font-size:15px;color:#1E4068;padding:14px 0 8px}
+.ftbl th,.ftbl td{border-bottom:1px solid #E8E1D1;padding:9px 10px;text-align:right;white-space:nowrap}
+.ftbl thead th{background:#EEF2F7;color:#1E4068;font-size:13px;font-weight:700;text-align:right}
+.ftbl thead th:first-child,.ftbl tbody th{text-align:left;white-space:normal;font-weight:500}
+.ftbl tbody th small{display:block;font-size:12px;color:#5A6874}
+.ftbl tr.sub th{background:#F7F5EE;font-weight:700;color:#1E4068;font-size:13px}
+.fnote{margin:10px 0 0;padding:0;list-style:none;font-size:13px;line-height:1.85;color:#5A6874}
+.fnote li{padding-left:1em;text-indent:-1em}
+.fnote li::before{content:"※ "}
+.fmore{margin:14px 0 0;border:1px solid #E2D9C6;border-radius:12px;padding:0 14px}
+.fmore summary{cursor:pointer;padding:12px 0;font-weight:700;font-size:14px;color:#1E4068}
+@media (max-width:600px){#fee .fbox{padding:20px 12px !important}.ftbl{font-size:12.5px}.ftbl th,.ftbl td{padding:8px 4px}.ftbl thead th{font-size:12px}.fmore{padding:0 8px}}
+</style><div class="ftbl-wrap"><table class="ftbl"><thead><tr><th scope="col">サービス（1回あたり）</th><th scope="col">1割負担</th><th scope="col">2割負担</th><th scope="col">3割負担</th></tr></thead><tbody><tr class="sub"><th colspan="4" scope="rowgroup">要介護1〜5の方</th></tr><tr><th scope="row">身体介護（20分未満）</th><td>279円</td><td>557円</td><td>836円</td></tr><tr><th scope="row">身体介護（20分以上30分未満）</th><td>417円</td><td>833円</td><td>1,250円</td></tr><tr><th scope="row">身体介護（30分以上60分未満）</th><td>660円</td><td>1,320円</td><td>1,979円</td></tr><tr><th scope="row">身体介護（60分以上90分未満）</th><td>967円</td><td>1,934円</td><td>2,901円</td></tr><tr><th scope="row">身体介護（90分以上120分未満）</th><td>1,109円</td><td>2,217円</td><td>3,325円</td></tr><tr><th scope="row">身体介護（120分以上150分未満）</th><td>1,248円</td><td>2,495円</td><td>3,743円</td></tr><tr><th scope="row">生活援助（20分以上45分未満）</th><td>306円</td><td>612円</td><td>918円</td></tr><tr><th scope="row">生活援助（45分以上）</th><td>376円</td><td>752円</td><td>1,128円</td></tr><tr class="sub"><th colspan="4" scope="rowgroup">要支援1・2の方（1か月あたり）</th></tr><tr><th scope="row">訪問型サービスⅠ<small>週1回程度</small></th><td>1,673円</td><td>3,346円</td><td>5,019円</td></tr><tr><th scope="row">訪問型サービスⅡ<small>週2回程度</small></th><td>3,341円</td><td>6,681円</td><td>10,022円</td></tr><tr><th scope="row">訪問型サービスⅢ<small>Ⅱを超えるご利用</small></th><td>5,301円</td><td>10,602円</td><td>15,902円</td></tr></tbody></table></div><details class="fmore"><summary>身体介護に続けて生活援助を行う場合の料金</summary><div class="ftbl-wrap"><table class="ftbl"><thead><tr><th scope="col">サービス（1回あたり）</th><th scope="col">1割負担</th><th scope="col">2割負担</th><th scope="col">3割負担</th></tr></thead><tbody><tr class="sub"><th colspan="4" scope="rowgroup">生活援助30分未満を続けた場合</th></tr><tr><th scope="row">身体介護20分以上30分未満</th><td>527円</td><td>1,054円</td><td>1,581円</td></tr><tr><th scope="row">身体介護30分以上60分未満</th><td>772円</td><td>1,543円</td><td>2,314円</td></tr><tr><th scope="row">身体介護60分以上90分未満</th><td>1,079円</td><td>2,157円</td><td>3,236円</td></tr><tr><th scope="row">身体介護90分以上120分未満</th><td>1,219円</td><td>2,438円</td><td>3,657円</td></tr><tr><th scope="row">身体介護120分以上150分未満</th><td>1,358円</td><td>2,716円</td><td>4,074円</td></tr><tr class="sub"><th colspan="4" scope="rowgroup">生活援助70分未満を続けた場合</th></tr><tr><th scope="row">身体介護20分以上30分未満</th><td>639円</td><td>1,278円</td><td>1,916円</td></tr><tr><th scope="row">身体介護30分以上60分未満</th><td>882円</td><td>1,764円</td><td>2,646円</td></tr><tr><th scope="row">身体介護60分以上90分未満</th><td>1,189円</td><td>2,378円</td><td>3,567円</td></tr><tr><th scope="row">身体介護90分以上120分未満</th><td>1,330円</td><td>2,659円</td><td>3,988円</td></tr><tr><th scope="row">身体介護120分以上150分未満</th><td>1,469円</td><td>2,937円</td><td>4,406円</td></tr></tbody></table></div><p style="margin:6px 0 14px;font-size:13px;color:#5A6874">当事業所では、生活援助は60分までのサービスとさせていただいております。</p></details><ul class="fnote"><li>令和8年6月1日現在の料金です。</li><li>上の金額は、ご利用の単位数と加算の単位数に、1単位11.05円をかけた合計額の約1割〜3割です。実際のご請求は、1か月分のご利用の合計から計算します。</li><li>1か月の利用限度額を超えた分は、全額自己負担になる場合があります。</li><li>このほか、初回（はじめてうかがう月や、2か月以上お休みした後の月）、緊急の訪問、夜間（訪問が18時以降になる場合など）、生活機能向上連携加算にあてはまる場合は、決められた金額が加わることがあります。</li><li>負担割合証が確認できない場合は、2割で請求させていただき、確認できたあとに精算する場合があります。</li><li>介護保険料の滞納がある場合は、この限りではありません。くわしくはお問い合わせください。</li></ul>
     </div>
     <div class="fee">
       <div style="border: 1px solid #E2D9C6; border-radius: 16px; padding: 26px">
